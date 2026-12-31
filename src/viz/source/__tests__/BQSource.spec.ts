@@ -1,6 +1,6 @@
 import { BQSource } from '@/viz/source/BQSource';
 
-const DEFAULT_DATASET = 'cartobq.maps.ais_tileset';
+const DEFAULT_DATASET = 'carto-public-resources.maps.ais_tileset';
 
 describe('BQSource', () => {
   describe('Source creation', () => {

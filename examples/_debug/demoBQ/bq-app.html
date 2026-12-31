@@ -125,7 +125,7 @@
         // bq source
         // const tileJsonEndpoint = 'https://us-central1-bqtiler-staging.cloudfunctions.net/tilejson'; // for staging
         const tileJsonEndpoint = 'https://bq1.cartocdn.com/tilejson'; // for PROD
-        const bq = new carto.viz.source.BQ('cartobq.maps.nyc_taxi_points_demo_id', {
+        const bq = new carto.viz.source.BQ('carto-public-resources.maps.nyc_taxi_points_demo_id', {
           // for PROD
           // const bq = new carto.viz.source.BQ('bqtiler-staging.maps.nyc_taxi_points_demo_id', { // for staging
           tileJsonEndpoint
